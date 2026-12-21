@@ -11,3 +11,6 @@ db.sqlite3
 .idea/
 .DS_Store
 Thumbs.db
+
+.vs/
+structure.txt
